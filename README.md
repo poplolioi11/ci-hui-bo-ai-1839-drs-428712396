@@ -29,6 +29,8 @@ Claude Opus 5.5 produced two separate image-based readings and revisited the ima
 
 歷史原文與忠實轉錄按公有領域狀態提供。新增說明及可受著作權保護的整理編排採 CC BY 4.0。 [權利說明](LICENSE.md)
 
-曲宸宇（Chu, Chen-Yu）。2026。慈惠博愛（1839，DRS 428712396） / Ci hui bo ai: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/ci-hui-bo-ai-1839-drs-428712396/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914)
+曲宸宇（Chu, Chen-Yu）。2026。慈惠博愛（1839，DRS 428712396） / Ci hui bo ai: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/ci-hui-bo-ai-1839-drs-428712396/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24388459) · [系列 DOI](https://doi.org/10.5281/zenodo.24388458)
 
 本資料集首次公開日期為 2026-11-20。底本刊行年為 1839 年。
+
+`PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。GitHub `main` 的引用檔與本頁另列已核的 Zenodo DOI。

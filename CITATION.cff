@@ -50,5 +50,13 @@
       "url": "https://id.lib.harvard.edu/alma/990081348600203941/catalog",
       "notes": "Harvard-Yenching Library DRS 428712396, call number RAREB TA 1978.1 35."
     }
+  ],
+  "doi": "10.5281/zenodo.24388459",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24388458",
+      "description": "Zenodo series DOI for all versions"
+    }
   ]
 }
