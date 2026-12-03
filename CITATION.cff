@@ -2,9 +2,8 @@
   "cff-version": "1.2.0",
   "message": "If you use this transcription dataset, cite this version and the source copy.",
   "type": "dataset",
-  "title": "慈惠博愛(哈佛燕京圖書館 DRS 428712396,1839 年刊本)轉錄 / Ci hui bo ai: Transcription",
-  "version": "0.2.0",
-  "date-released": "2026-11-20",
+  "title": "慈惠博愛（哈佛燕京圖書館 DRS 428712396，1839 年刊本）轉錄 / Ci hui bo ai: Transcription",
+  "version": "0.2.2",
   "authors": [
     {
       "family-names": "Chu",
@@ -12,9 +11,9 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "url": "https://github.com/poplolioi11/ci-hui-bo-ai-1839-drs-428712396/releases/tag/v0.2.0",
+  "url": "https://doi.org/10.5281/zenodo.24783114",
   "repository-code": "https://github.com/poplolioi11/ci-hui-bo-ai-1839-drs-428712396",
-  "abstract": "Ci hui bo ai (慈惠博愛) is a Chinese-language work by Karl Friedrich August Gützlaff (1803–1851), issued in Singapore in 1839. It recounts how village neighbours fall into litigation over trivial matters and how a pastor teaches them to treat one another with Christian charity. The text is relevant to research on nineteenth-century Singapore printing, Chinese-language Protestant literature, and village disputes and ethical narrative. The dataset transcribes twelve images of Harvard-Yenching Library DRS 428712396, including nine text-bearing faces, and provides JSON, TXT, TEI, and an itemized review register. The AI-reviewed transcription retains 99 unresolved comparison items. Full human collation is outstanding.",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 12 source frames and 106 unchanged units. Original JSON, TXT, TEI and review evidence are retained. This revision corrects the v0.2.1 citation file.",
   "keywords": [
     "宗教史",
     "History of Religion",
@@ -65,14 +64,33 @@
       },
       "url": "https://id.lib.harvard.edu/alma/990081348600203941/catalog",
       "notes": "Harvard-Yenching Library DRS 428712396, call number RAREB TA 1978.1 35."
+    },
+    {
+      "type": "data",
+      "title": "慈惠博愛(1839,DRS 428712396) / Ci hui bo ai: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24388459"
+    },
+    {
+      "type": "data",
+      "title": "慈惠博愛（哈佛燕京圖書館 DRS 428712396，1839 年刊本）轉錄 / Ci hui bo ai: Transcription",
+      "version": "0.2.1",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24782762"
     }
   ],
-  "doi": "10.5281/zenodo.24388459",
-  "identifiers": [
-    {
-      "type": "doi",
-      "value": "10.5281/zenodo.24388458",
-      "description": "Zenodo series DOI for all versions"
-    }
-  ]
+  "doi": "10.5281/zenodo.24783114"
 }

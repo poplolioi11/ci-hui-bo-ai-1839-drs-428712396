@@ -1,0 +1,83 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If you use this transcription dataset, cite this version and the source copy.",
+  "type": "dataset",
+  "title": "慈惠博愛（哈佛燕京圖書館 DRS 428712396，1839 年刊本）轉錄 / Ci hui bo ai: Transcription",
+  "version": "0.2.1",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "url": "https://doi.org/10.5281/zenodo.24782762",
+  "repository-code": "https://github.com/poplolioi11/ci-hui-bo-ai-1839-drs-428712396",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 12 source frames and 106 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
+  "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "新加坡出版史",
+    "Singapore Publishing History",
+    "慈惠博愛",
+    "Ci hui bo ai",
+    "郭實獵",
+    "Karl Friedrich August Gützlaff",
+    "漢語新教文獻",
+    "Chinese-language Protestant literature",
+    "十九世紀新加坡出版",
+    "Nineteenth-century Singapore printing",
+    "鄉村鄰里爭訟",
+    "Village disputes and litigation",
+    "基督教倫理敘事",
+    "Christian ethical narrative",
+    "古籍轉錄",
+    "Historical text transcription",
+    "TEI P5",
+    "堅夏書院藏板",
+    "宗教與社會",
+    "Religion and society",
+    "History of Christianity",
+    "基督教史",
+    "Missionary printing",
+    "傳教印刷",
+    "Singapore history",
+    "新加坡史",
+    "Social ethics",
+    "社會倫理"
+  ],
+  "references": [
+    {
+      "type": "book",
+      "title": "慈惠博愛",
+      "authors": [
+        {
+          "family-names": "Gützlaff",
+          "given-names": "Karl Friedrich August"
+        }
+      ],
+      "year": 1839,
+      "publisher": {
+        "name": "堅夏書院"
+      },
+      "url": "https://id.lib.harvard.edu/alma/990081348600203941/catalog",
+      "notes": "Harvard-Yenching Library DRS 428712396, call number RAREB TA 1978.1 35."
+    },
+    {
+      "type": "dataset",
+      "title": "慈惠博愛(1839,DRS 428712396) / Ci hui bo ai: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24388459"
+    }
+  ],
+  "doi": "10.5281/zenodo.24782762"
+}
