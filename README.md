@@ -1,4 +1,4 @@
-# 慈惠博愛（1839，DRS 428712396） / Ci hui bo ai: Transcription Dataset
+# 慈惠博愛(哈佛燕京圖書館 DRS 428712396,1839 年刊本)轉錄 / Ci hui bo ai: Transcription
 
 《慈惠博愛》為郭實獵（Karl Friedrich August Gützlaff，1803–1851）所著，道光十九年（1839）新加坡堅夏書院藏板。書中敘述鄉村鄰里因細故爭訟，牧師以基督教慈愛之義教導雙方彼此相待。此書可供十九世紀新加坡出版、漢語新教文獻，以及鄉村爭端與倫理敘事研究參考。本資料集轉錄哈佛燕京圖書館藏本 DRS 428712396 的 12 幅影像，含九個正文面及題封、封裏和末幅版心。提供 JSON、TXT、TEI 和逐項覆核紀錄。此為 AI 校讀稿，保留 99 項未解，人工全文二校待完成。
 
@@ -34,3 +34,13 @@ Claude Opus 5.5 produced two separate image-based readings and revisited the ima
 本資料集首次公開日期為 2026-11-20。底本刊行年為 1839 年。
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。GitHub `main` 的引用檔與本頁另列已核的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 12 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/ci-hui-bo-ai-1839-drs-428712396/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
